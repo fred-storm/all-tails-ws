@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="author" content="Adam Frederick" />
+        <meta
+            name="description"
+            content="All Tails Veterinarian Clinic is a local clinic dedicated to bringing you world class pet care"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" type="text/css" href="stylesheet.css" />
+        <title>All Tails Veterinarian Clinic</title>
+        <style>
+            main .hero {
+                background-color: #fffcb3;
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                gap: 1.5rem;
+                height: 35vh;
+                padding: 0.725rem;
+                margin: 1.5rem;
+                border-radius: 1.5rem;
+            }
+            main .hero .hero-img {
+                grid-column: 1;
+            }
+            main .hero .hero-img > img {
+                border-radius: 2rem;
+                margin-block: 1rem;
+            }
+            main .scheduleBtn {
+                background-color: #001c4c;
+                color: white;
+                grid-column: 2;
+                margin-inline: auto;
+                border-radius: 20rem;
+                width: 50%;
+                height: 3rem;
+                font-size: 1.1rem;
+                transform: translateY(-235%);
+            }
+            main .hero .worldClass {
+                text-align: center;
+                font-size: 2.25rem;
+                grid-column: 3;
+                margin: auto;
+            }
+            main .hero .worldClass .care {
+                font-size: 5.5rem;
+                font-weight: 900;
+                margin: 0.275rem;
+                padding: 0.5rem;
+                color: #001c4c;
+                transform: rotate(-12.5deg);
+            }
+            main .careClause {
+                margin-block: 1rem;
+                margin-inline: 1.5rem;
+                padding: 0.725rem;
+                border-radius: 1.5rem;
+                text-align: center;
+                background-color: #f0f6ff;
+            }
+            main .careClause .catch {
+                color: #001c4c;
+                font-size: 2.5rem;
+                font-weight: 700;
+            }
+            main .careClause h2 {
+                color: #001c4c;
+                font-size: 3rem;
+            }
+            main .offers {
+                margin-block: 1rem;
+                margin-inline: 1.5rem;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                background-color: #fffcb3;
+                /*max-width: 100vw;*/
+                height: 15vh;
+                border-radius: 2rem;
+                align-items: center;
+            }
+            main .offers ul {
+                list-style-type: none;
+                font-size: 1.5rem;
+                font-weight: 300;
+            }
+            main .offers p {
+                font-size: 2.5rem;
+                font-weight: 500;
+                color: #001c4c;
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <div class="logo">
+                <img src="images/logo.gif" alt="All Tails Logo" />
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" id="current-page">Home</a></li>
+                    <li>
+                        <a href="booking.html" class="bookingNav">Booking</a>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="other-services.html">Other Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>All Tails Veterinarian Clinic</h1>
+            <div class="home">
+                <div class="hero">
+                    <div class="slogan">
+                        <div class="hero-img">
+                            <img
+                                src="images/dog-care.jpg"
+                                alt="image of a dog getting examined by a veterinarian"
+                            />
+                        </div>
+                    </div>
+                    <div class="worldClass">
+                        <p>World class veterinarian</p>
+                        <p class="care" role="banner">CARE</p>
+                    </div>
+                    <button class="scheduleBtn">Schedule an Appointment</button>
+                </div>
+
+                <div class="careClause">
+                    <h2 class="introCare">We Care</h2>
+                    <p>
+                        for any of your pets. <br />We can handle K9 tails,
+                        feline tails, and feathered tails of all shapes and
+                        sizes. We have some specialized care for felines,
+                        ferrets, and K9s; we can also treat farm animals and
+                        live stock as well. Our doctors have years of
+                        specialized experience to make sure your pet gets the
+                        care they need, and the attention you want. Whether you
+                        need preventative veterinary care, acute care, or
+                        nutrition for your pet we have you covered. We will
+                        cover your furry friend from birth/adoption all the way
+                        through life; we even have some specialized geriatric
+                        care. Pet care is what we do!
+                    </p>
+                    <p class="catch">
+                        All Tails will keep your pet's tail wagging.
+                    </p>
+                </div>
+                <div class="offers" role="list">
+                    <p>We offer the following in pet care:</p>
+                    <ul>
+                        <li>Vaccines</li>
+                        <li>Declaws</li>
+                        <li>Spay/Neuter</li>
+                    </ul>
+                </div>
+                <div class="closing" role="note">
+                    <p>
+                        Regardless of the reason for the visit, we hope an open
+                        and inviting clinic with smiling and professional staff
+                        will put your mind at ease.Our veterinarians and staff
+                        will not only treat your pet, but they will ensure that
+                        your needs are satisfied as well. We do not want you
+                        stressing over any details, just working to keep your
+                        pet and friend healthy and happy. Leave the worrying to
+                        us and we leave the tail waggin’ to the pets.
+                    </p>
+                </div>
+                <div class="home-decor">
+                    <img
+                        src="images/parrot.jpg"
+                        alt="picture of a parrot on a stick"
+                    />
+                    <img
+                        src="images/dog.jpg"
+                        alt="picture of a dog laying down"
+                    />
+                    <img src="images/cat.jpg" alt="picture of a cat" />
+                    <img
+                        src="images/bunny.jpg"
+                        alt="picture of a rabbit sitting on grass"
+                    />
+                </div>
+            </div>
+        </main>
+        <footer>
+            <hr />
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="booking.html">Booking</a> |
+                <a href="about.html">About</a> |
+                <a href="other-services.html">Other Services</a> |
+                <a href="contact.html">Contact Us</a>
+            </p>
+        </footer>
+    </body>
+</html>

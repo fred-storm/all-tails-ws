@@ -1,0 +1,58 @@
+@charset "utf: -8px;";
+
+body {
+    background-color: #fffff7;
+    height: 100vh;
+}
+
+header {
+    background-color: #fffff9;
+    display: flex;
+    justify-content: space-between;
+}
+
+header nav ul {
+    display: flex;
+    list-style-type: none;
+    color: black;
+
+    a {
+        color: black;
+        text-decoration: none;
+        margin: 1em;
+    }
+}
+main h1 {
+    color: #4b4800;
+    text-align: center;
+}
+
+.groomHead {
+    background-color: #001c4c;
+    color: white;
+    margin-top: auto;
+}
+.groomBody {
+    background-color: #fffed9;
+}
+.kennelBody {
+    background-color: #fffed9;
+}
+.kennelHead {
+    background-color: #001c4c;
+    color: white;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: auto;
+    p {
+        position: relative;
+    }
+    a {
+        position: relative;
+        margin-bottom: 0vh;
+        text-decoration: none;
+        color: black;
+    }
+}

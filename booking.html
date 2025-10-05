@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="author" content="Adam Frederick" />
+        <meta
+            name="description"
+            content="The online scheduling portal for All Tails Veterinarian Clinic"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" type="text/css" href="stylesheet.css" />
+        <title>Appointment - All Tails Veterinary</title>
+    </head>
+
+    <body>
+        <header>
+            <div class="logo">
+                <img src="images/logo.gif" alt="All Tails Logo" />
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li>
+                        <a href="#" id="current-page" class="bookingNav"
+                            >Booking</a
+                        >
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="other-services.html">Other Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>Appointment</h1>
+            <div class="booking-instructions" role="note">
+                <p>
+                    Thank you for utilizing our online booking portal.
+                    Completing this form will begin the scheduling process for
+                    an appointment with one of our veterinarians. You must
+                    confirm the appointment by phone with 3 hours, we will call
+                    you to confirm. We will work with you to ensure that your
+                    scheduling needs are met so that your pet can be seen by one
+                    of our leading veterinarians.
+                </p>
+            </div>
+            <div class="booking">
+                <div class="specialties" role="note">
+                    <h3>Specialties</h3>
+                    <ol>
+                        <li>Feline weight management</li>
+                        <li>Ferret gland removal</li>
+                        <li>K9 stress management</li>
+                    </ol>
+                </div>
+                <div class="bookingForm">
+                    <h2 class="scheduleAssit">Scheduling Assistant</h2>
+                    <form
+                        action="#"
+                        name="apptForm"
+                        onsubmit="return formReqs()"
+                    >
+                        <fieldset class="pInfo">
+                            <legend>Patient Infromation</legend>
+                            <p class="formRequired">
+                                Is this a new or returning patient?
+                            </p>
+                            <input
+                                type="radio"
+                                name="patientType"
+                                id="newPatient"
+                                class="formRequired"
+                                value="new"
+                                required
+                            />
+                            <label for="newPatient">New</label>
+                            <input
+                                type="radio"
+                                name="patientType"
+                                id="oldPatient"
+                                value="old"
+                            />
+                            <label for="oldPatient">Returning</label>
+                            <br />
+                            <label for="petName">Pet's Name:</label>
+                            <input
+                                type="text"
+                                name="petName"
+                                id="petName"
+                                placeholder="Pet's name"
+                            />
+                            <br />
+                            <label class="formRequired" for="petType"
+                                >What is your pet?</label
+                            >
+                            <br />
+                            <select name="petType" id="petType" required>
+                                <option value="">Select option</option>
+                                <option value="Dog">Dog</option>
+                                <option value="Cat">Cat</option>
+                                <option value="Bird">Bird</option>
+                                <option value="Rabbit">Rabbit</option>
+                                <option value="Turtle">Turtle</option>
+                                <option value="Fish">
+                                    Shark bait! Oo Ha Ha!
+                                </option>
+                            </select>
+                        </fieldset>
+                        <fieldset class="oInfo">
+                            <legend>Owner Information</legend>
+                            <label for="ownerName" class="formRequired"
+                                >Name:</label
+                            >
+                            <input
+                                type="text"
+                                name="ownerName"
+                                id="ownerName"
+                                class="formRequired"
+                                placeholder="First Lastname"
+                                required
+                            />
+                            <label for="email">Email:</label>
+                            <input
+                                type="text"
+                                name="email"
+                                id="email"
+                                pattern=".*@.*\..*"
+                                placeholder="email@domain.com"
+                            />
+                            <!-- The pattern in the email input just checks that there is a "@" symbol and a period where a domain seperator would be -->
+
+                            <label for="tel" class="formRequired"
+                                >Telephone:</label
+                            >
+                            <input
+                                type="tel"
+                                name="tel"
+                                id="tel"
+                                placeholder="123-456-7890"
+                                minlength="10"
+                                class="formRequired"
+                                pattern="^\d{3}(-|\.)?\d{3}(-|\.)?\d{4}$"
+                                required
+                            />
+                            <!-- The pattern in the tel input will accept 10 digits with no seperator, a dash seperator, or a period seperator -->
+                        </fieldset>
+                        <fieldset class="aptDetails">
+                            <legend>Appointment Details</legend>
+                            <p>Which service do you need an appointment for?</p>
+                            <input
+                                type="checkbox"
+                                name="service-type"
+                                id="vetSvc"
+                                value="vetSvc"
+                            /><label for="vetSvc">Veterinarian</label>
+                            <input
+                                type="checkbox"
+                                name="service-type"
+                                id="groomSvc"
+                                value="groomSvc"
+                            /><label for="groomSvc">Grooming</label>
+                            <input
+                                type="checkbox"
+                                name="service-type"
+                                id="kennelSvc"
+                                value="kennelSvc"
+                            /><label for="kennelSvc">Kennel</label>
+                            <br />
+                            <label for="aptDate">Date:</label>
+                            <input
+                                type="date"
+                                name="aptDate"
+                                id="aptDate"
+                                min="2025-09-01"
+                                max="2026-12-30"
+                            />
+                            <label for="aptTime">Time:</label>
+                            <input
+                                type="time"
+                                name="aptTime"
+                                id="aptTime"
+                                min="08:00"
+                                max="17:00"
+                                step="900"
+                            />
+                            <br />
+                            <input
+                                type="number"
+                                name="numPets"
+                                id="numPets"
+                                class="numPetsBox"
+                                min="1"
+                                max="5"
+                                step="1"
+                            />
+                            <label for="numPets" class="numPets"
+                                >Number of pets for this visit?</label
+                            >
+                            <br />
+                            <label for="symptoms" class="symptoms"
+                                >Reason for appointment</label
+                            >
+                            <textarea
+                                name="symptoms"
+                                id="symptoms"
+                                minlength="5"
+                                maxlength="500"
+                                placeholder="Whats is going on with your pet, or what services do you need? (500 char max) "
+                            ></textarea>
+                        </fieldset>
+                        <fieldset class="legal">
+                            <legend>Legaleze!</legend>
+                            <input
+                                type="checkbox"
+                                name="agree"
+                                id="agree"
+                                class="formRequired"
+                                value="yes"
+                                required
+                            />
+                            <label for="agree" class="formRequired"
+                                >You agree to our <a href="#">terms</a> and
+                                <a href="#">conditions</a></label
+                            >
+                        </fieldset>
+                        <input type="submit" value="Submit" id="submit" />
+                    </form>
+                </div>
+
+                <div class="photo-decor">
+                    <img
+                        src="images/bunny2.jpg"
+                        alt="person holding bunny at veterinary clinic"
+                    />
+                    <img
+                        src="images/cat2.jpg"
+                        alt="cat standing with sad face"
+                    />
+                </div>
+                <div class="comments" role="note">
+                    <p>
+                        You can schedule veterinary appointments, grooming
+                        appointments, or kennel stays as needed with the same
+                        form. If you are in need of other services please just
+                        add a note in the symptoms portion of the form.
+                        <br /><br />
+                        Your pet is important to us, if you feel that the online
+                        portal is not sufficient for your needs please give us a
+                        call and we will work with you to schedule the services
+                        needed to meet your needs. We will work with you to
+                        ensure that your scheduling needs are met so that your
+                        pet can be seen by one of our leading veterinarians.
+                    </p>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <hr />
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="booking.html">Booking</a> |
+                <a href="about.html">About</a> |
+                <a href="other-services.html">Other Services</a> |
+                <a href="contact.html">Contact Us</a>
+            </p>
+        </footer>
+        <script>
+            function formReqs() {
+                /*this function will check that the pet name is not blank. */
+                let pName = document.forms["apptForm"]["petName"].value;
+                if (pName == "") {
+                    alert("Yo, Yo! I need to know your pet's name!");
+                    return false;
+                }
+                return checkDate();
+            }
+            function checkDate() {
+                /*This function is to check that the date entered on the form is equal to or greater than todays date. */
+                let today = new Date();
+                let day = today.getDate();
+                let year = today.getFullYear();
+                let month = new Intl.DateTimeFormat("en-us", {
+                    month: "2-digit",
+                }).format(today);
+                let formattedDate = `${year}-${month}-${day}`;
+                let formDate = document.getElementById("aptDate").value;
+                if (formDate < formattedDate) {
+                    alert(
+                        "Please enter a date that is not in the past! We are good, but not that good",
+                    );
+                    return false;
+                }
+                return true;
+            }
+        </script>
+    </body>
+</html>

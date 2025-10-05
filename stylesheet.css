@@ -1,0 +1,503 @@
+@charset "utf-8";
+
+* {
+    font-family: Geist, Arial, Veranda, Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #fffff7;
+    max-width: 100%;
+}
+img {
+    max-width: 100%;
+}
+header {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+}
+header .logo {
+    z-index: 999;
+}
+header .logo img {
+    display: block;
+    position: absolute;
+    margin-top: 0.5rem;
+    margin-left: 0.5rem;
+    border: black solid 0.1rem;
+    border-radius: 50%;
+}
+header nav {
+    display: flex;
+    width: 100vw;
+    justify-content: space-around;
+    max-height: 10vh;
+}
+header nav ul {
+    margin-top: 1rem;
+    display: flex;
+    list-style-type: none;
+    max-height: 25%;
+    margin-left: auto;
+}
+header nav ul li {
+    margin: 0.275rem;
+}
+header nav a {
+    margin: 0.5rem 0 0.5rem 0;
+    padding: 0.5rem 1rem;
+    background-color: #f6f6f6;
+    color: black;
+    text-decoration: none;
+}
+header nav a:hover {
+    color: #d5d1d1;
+}
+header nav .bookingNav {
+    font-weight: 500;
+    text-align: center;
+}
+header nav .bookingNav:hover {
+    background-color: #c7d6f0;
+    border-radius: 1rem;
+    color: #4b4800;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+main {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+main h1 {
+    font-family: Geist;
+    font-weight: 900;
+    font-size: 4rem;
+    text-align: center;
+    position: relative;
+    margin-block: 0.5rem;
+    padding: 0;
+    color: #001c4c;
+}
+.home .closing {
+    margin: 1rem;
+    padding: 1rem;
+    font-size: 1.15rem;
+}
+.home .home-decor {
+    margin: 2rem;
+}
+.home .home-decor img {
+    border-radius: 10%;
+    margin: 1rem;
+}
+/*Start of Booking page styling */
+.booking-instructions {
+    background-color: #f0f6ff;
+    border-radius: 0.5rem;
+    margin: 0.5rem;
+    padding: 0.5rem;
+}
+.booking {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+}
+.booking .bookingForm {
+    grid-column: 2;
+    text-align: center;
+    border-radius: 0.5rem;
+    font-size: 2rem;
+    margin: 0.5em;
+}
+.booking .bookingForm form {
+    background-color: #f0f6ff;
+    border: 0.15rem solid #d5d1d1;
+    border-radius: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 300;
+    width: 100%;
+    padding: 2rem;
+    box-shadow: -1rem 0.5rem 0.5rem 0.5rem #cfdcf4;
+}
+.booking .bookingForm form .formRequired:after {
+    /*Added asteriks to meet assignment part 4 sect 2a */
+    content: " *";
+    color: mediumvioletred;
+}
+.booking .bookingForm form #petType {
+    /*New style added via id to meet requirements of assignment part 4 sect 3a */
+    background-color: #c7d6f0;
+    border-radius: 2rem;
+    padding: 0.2rem;
+}
+.booking .bookingForm form fieldset {
+    border: none;
+    border-radius: 0.5rem; /*Updated styling to meet requirements in asignment Part 4 sect 3b. */
+    margin: 1.275rem;
+    background-color: #fffcb3;
+    padding: 0.5rem;
+    line-height: 1.5rem;
+    box-shadow: 1rem 0.5rem 0.5rem 0.5rem #b2ac06;
+}
+.booking .bookingForm form .pInfo p {
+    font-size: 1.15rem;
+    font-weight: 300;
+}
+.booking .bookingForm form .oInfo {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+.booking .bookingForm form .aptDetails {
+    height: 28rem;
+    width: 92%;
+    line-height: 1.7rem;
+}
+.booking .bookingForm form .aptDetails p {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+}
+.booking .bookingForm form .aptDetails label {
+    margin-bottom: auto;
+}
+.booking .bookingForm form .aptDetails .symptoms {
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+.booking .bookingForm form .aptDetails .numPetsBox {
+    width: 15%;
+}
+.booking .bookingForm form .aptDetails textarea {
+    display: block;
+    min-width: 80%;
+    min-height: 12rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+.booking .bookingForm form legend {
+    background-color: #001c4c;
+    color: white;
+    text-align: center;
+    font-size: 1.25rem; /*Updated styling to meet requirements in asignment Part 4 sect 3b. */
+    font-weight: 400;
+    padding-inline: 0.5rem;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+    width: 95%;
+}
+.booking .bookingForm form label {
+    margin: 0.275rem;
+    font-size: 1.15rem;
+    color: #001c4c;
+}
+.booking .bookingForm form input {
+    box-shadow: 0.1rem 0.1rem 0.1rem 0.1rem lightslategray;
+    margin: 0.275rem;
+    display: inline-block;
+    border-radius: 0.4rem; /*Updated styling to meet requirements in asignment Part 4 sect 3b. */
+    padding: 0.275rem; /*Updated styling to meet requirements in asignment Part 4 sect 3b. */
+}
+.booking .bookingForm form .legal input {
+    display: inline-block;
+}
+.booking .bookingForm form .legal legend {
+    margin: 0;
+}
+.booking .bookingForm form .legal label {
+    font-size: 0.9rem;
+    display: inline-block;
+    margin: 0;
+}
+.booking .bookingForm form #submit {
+    background-color: #001c4c;
+    color: white;
+    width: 30%;
+    font-size: 1.25rem;
+    font-weight: 400;
+    border-radius: 2rem;
+    border: 0.15rem solid white;
+}
+.booking .bookingForm form #submit:hover {
+    background-color: #f0f6ff;
+    color: black;
+    width: 30%;
+    font-size: 1.25rem;
+    font-weight: 400;
+    border-radius: 2rem;
+    border: 0.15rem solid #8eff7f;
+}
+.booking .specialties {
+    background-color: #001c4c;
+    border-radius: 0.5rem;
+    position: sticky; /*Updated styling to meet requirements in asignment Part 4 sect 3b. */
+    top: 10%;
+    padding: 0.25rem;
+    max-height: 25%;
+    color: white;
+    width: 15rem;
+    margin: 1rem;
+    margin-top: 0.5rem;
+    font-size: 1.15rem;
+    line-height: 3.5rem;
+    box-shadow: 1rem 0.5rem 0.5rem 0.5rem #cfdcf4;
+}
+.booking .specialties h3 {
+    font-size: 2rem;
+    font-weight: 400;
+    text-decoration: underline;
+}
+.booking .photo-decor {
+    grid-column: 3;
+    position: sticky; /*Updated styling to meet requirements in asignment Part 4 sect 3b. */
+    top: 10%;
+    max-height: 40%;
+}
+.booking .photo-decor img {
+    padding: 1rem;
+    border-radius: 2rem;
+    box-shadow: 0.5rem 0.4rem 0.4rem 0.4rem #cfdcf4;
+}
+.booking .comments {
+    grid-column: 2;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+/* Start of the About Page styling */
+.about .hero img {
+    border-radius: 2rem;
+}
+.about .staff-group {
+    margin: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.about .staff-group img {
+    margin: 1rem;
+    padding: 2rem;
+}
+.about .values {
+    background-color: #001c4c;
+    border-radius: 2rem;
+    margin: 1rem;
+    color: white;
+    text-align: center;
+}
+.about .values h2 {
+    font-weight: 600;
+    font-size: 2.5rem;
+}
+.about .values dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-weight: 300;
+    font-size: 1.3rem;
+    padding-bottom: 0.275rem;
+}
+.about .values dt {
+    grid-column: 1;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-left: auto;
+    padding-right: 0.5rem;
+    text-decoration: underline;
+}
+.about .values dd {
+    grid-column: 2;
+    margin-right: auto;
+    margin-top: auto;
+    padding-left: 0.5rem;
+}
+.about .doctors {
+    display: flex;
+}
+.about .doc1,
+.about .doc2,
+.about .doc3 {
+    background-color: #fffcb3;
+    color: #2c5191;
+    margin: 1rem;
+    padding: 0.75rem;
+    line-height: 2rem;
+}
+.about .doc1 h3,
+.about .doc2 h3,
+.about .doc3 h3 {
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+.about .doc1 img,
+.about .doc2 img,
+.about .doc3 img {
+    border-radius: 50%;
+}
+/*Start of Other-Service Page styling */
+
+.service .serviceWrap {
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-content: space-around;
+}
+.service .serviceWrap img {
+    border-radius: 2rem;
+}
+.service .serviceWrap .groom {
+    grid-column: 1;
+    align-items: center;
+    margin: 0.5rem;
+    padding: 0.5rem;
+}
+.service .serviceWrap .groom ul {
+    list-style: none;
+}
+.service .serviceWrap .groom .kennel {
+    grid-column: 2;
+    align-items: center;
+    margin: 0.5rem;
+    padding: 0.5rem;
+}
+.service .serviceWrap .kennel ul {
+    list-style: none;
+}
+.service .serviceWrap .groomHead,
+.service .serviceWrap .kennelHead {
+    background-color: #001c4c;
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 3rem;
+    margin: 1.275rem;
+}
+.service .serviceWrap .groomBody,
+.service .serviceWrap .kennelBody {
+    background-color: #fffed9;
+    font-size: 1.4rem;
+    font-weight: 400;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    line-height: 3rem;
+}
+.service .serviceWrap .pitch {
+    background-color: #f0f6ff;
+    border-radius: 0.5rem;
+    margin: 1rem;
+    padding: 0.5rem;
+    font-size: 1.05rem;
+    line-height: 1.5rem;
+}
+/*Start of Contact Page Styling */
+.contact .officeAddress {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin: 0.725rem;
+    background-color: #f0f6ff;
+    color: #4b4800;
+    text-align: center;
+    font-size: 2.5rem;
+}
+.contact .officeAddress .opening {
+    font-size: 1rem;
+    margin: 0;
+    grid-column: 1;
+    background-color: blue;
+    padding: 0;
+    max-height: 3rem;
+}
+.contact .officeAddress p {
+    grid-column: 2;
+    margin-block: 2rem;
+}
+.contact .officeAddress .tel {
+    text-align: center;
+    grid-column: 2;
+    margin: 0;
+    transform: translateY(-2rem);
+}
+.contact .officeAddress img {
+    border-radius: 1.5rem;
+    margin: 0.275rem;
+}
+.contact .hours {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 1rem;
+}
+.contact .hours h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    background-color: #4b4800;
+    color: white;
+    grid-column: 2;
+}
+.contact .hours table {
+    background-color: #4b4800;
+    color: white;
+    font-size: 1rem;
+    font-weight: 200;
+    grid-column: 2;
+}
+.contact .hours .groomHours {
+    grid-column: 1;
+    background-color: #f0f6ff;
+    border-radius: 50%;
+    margin: 1.75rem;
+    padding: 0.5rem;
+}
+.contact .hours .kennelHours {
+    grid-column: 3;
+    background-color: #f0f6ff;
+    border-radius: 50%;
+    margin: 1.75rem;
+    padding: 0.5rem;
+}
+.contact .closing {
+    margin: 1rem;
+    font-size: 1.25rem;
+}
+.contact .emergency {
+    margin: 1.5rem;
+    background-color: #001c4c;
+    color: #ff7f7f;
+    text-align: center;
+    padding: 0.725rem;
+    /* text-decoration: underline; Uncomment if link to procedures is built*/
+    border-radius: 1rem;
+    width: 55vh;
+    position: relative;
+    left: 35%;
+    box-shadow: 0.5rem 1rem 0.5rem grey;
+}
+.contact .onCallDisclaimer {
+    margin: 1rem;
+    background-color: #f0f6ff;
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+.contact .socialMessage {
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background-color: #fffed9;
+}
+.contact .links {
+    text-align: center;
+}
+.contact .links a {
+    text-decoration: none;
+    margin: 0.75rem;
+}
+footer {
+    margin-top: 2em;
+    text-align: center;
+}
+footer a:hover {
+    color: #d5d1d1;
+}
+footer a {
+    color: black;
+    text-decoration: none;
+}
